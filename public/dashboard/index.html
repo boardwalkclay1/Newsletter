@@ -37,10 +37,19 @@
 
       <h1 class="studio-title">Boardwalk Newsletter Studio</h1>
 
+      <section aria-labelledby="scrapeHeading">
+        <h2 id="scrapeHeading">Skating news</h2>
+        <p>News refreshes approximately every two days. You can also request a refresh here.</p>
+        <button id="scrapeBtn" class="btn-generate" type="button">Refresh skating news</button>
+        <p id="scrapeStatus" role="status" aria-live="polite"></p>
+        <div id="scrapedNews"></div>
+      </section>
+      <hr>
+      <p>The newsletter editor and publishing controls are not yet connected. Email signup and delivery are not available.</p>
       <!-- BUTTONS (TOP LEFT + TOP RIGHT) -->
       <div class="top-buttons">
-        <button id="generateBtn" class="btn-generate">📝 Generate Newsletter</button>
-        <button id="publishBtn" class="btn-publish right">🚀 Publish</button>
+        <button id="generateBtn" class="btn-generate" disabled>📝 Generate Newsletter</button>
+        <button id="publishBtn" class="btn-publish right" disabled>🚀 Publish</button>
       </div>
 
       <hr>
