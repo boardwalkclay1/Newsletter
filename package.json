@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "scrape": "node scripts/aggregate-news.js",
-    "build": "node scripts/build-newsletter.js"
+    "test": "node --test"
   },
   "dependencies": {
     "axios": "^1.6.7",
